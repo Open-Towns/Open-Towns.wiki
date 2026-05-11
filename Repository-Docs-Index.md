@@ -12,7 +12,14 @@ Wiki pages should link to repo docs, summarize them when useful, and help contri
 
 | Document | Purpose | Location |
 |---|---|---|
-| [PricesManager](https://github.com/Open-Towns/Open-Towns/blob/main/docs/PricesManager.md) | Explains base item value calculation, military item stat pricing, price rules from `prices.xml`, and caravan vendor markup behavior. | `docs/prices-manager.md` |
+| Document | Purpose |
+|---|---|
+| [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md) | Main project overview. |
+| [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/docs/getting-started/BUILDING.md) | Build and run instructions. |
+| [`docs/modding/MODDING.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/MODDING.md) | Modding notes and future mod support. |
+| [`docs/modding/TOWNS_PLUS_PLUS.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/TOWNS_PLUS_PLUS.md) | Towns++ related notes. |
+| [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/docs/CHANGELOG.md) | Project change history. |
+| [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/docs/systems/PricesManager.md) | PricesManager system documentation. |
 
 ---
 
@@ -25,20 +32,6 @@ When adding a new documentation file:
 3. Link the file from this page.
 4. Keep implementation details in the repo doc.
 5. Use the Wiki for navigation, summaries, and contributor-friendly explanations.
-
----
-
-# Suggested future docs
-
-| Suggested document | Purpose |
-|---|---|
-| `docs/project-structure.md` | Explains the main folders, source layout, and where contributors should start. |
-| `docs/building-open-towns.md` | Explains how to build and run Open-Towns locally. |
-| `docs/mod-loading.md` | Explains the current and planned mod loading system. |
-| `docs/data-files.md` | Explains game data files, XML formats, and loading rules. |
-| `docs/ui-scaling.md` | Tracks UI and menu scaling behavior, issues, and fixes. |
-| `docs/release-process.md` | Explains how maintainers create releases, dev builds, and nightly builds. |
-| `docs/github-workflow.md` | Explains issues, branches, pull requests, required reviews, and contribution flow. |
 
 ---
 
