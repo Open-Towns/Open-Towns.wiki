@@ -10,8 +10,6 @@ Wiki pages should link to repo docs, summarize them when useful, and help contri
 
 # Current docs
 
-| Document | Purpose | Location |
-|---|---|---|
 | Document | Purpose |
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md) | Main project overview. |
