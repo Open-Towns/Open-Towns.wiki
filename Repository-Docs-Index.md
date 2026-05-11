@@ -12,7 +12,7 @@ Wiki pages should link to repo docs, summarize them when useful, and help contri
 
 | Document | Purpose | Location |
 |---|---|---|
-| [PricesManager](https://github.com/Open-Towns/Open-Towns/blob/main/docs/prices-manager.md) | Explains base item value calculation, military item stat pricing, price rules from `prices.xml`, and caravan vendor markup behavior. | `docs/prices-manager.md` |
+| [PricesManager](https://github.com/Open-Towns/Open-Towns/blob/main/docs/PricesManager.md) | Explains base item value calculation, military item stat pricing, price rules from `prices.xml`, and caravan vendor markup behavior. | `docs/prices-manager.md` |
 
 ---
 
