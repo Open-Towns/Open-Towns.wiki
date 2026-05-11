@@ -220,14 +220,7 @@ The Wiki should help contributors find and understand that documentation.
 
 ## Current Repository Docs
 
-| Document | Purpose |
-|---|---|
-| [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md) | Main project overview. |
-| [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/docs/getting-started/BUILDING.md) | Build and run instructions. |
-| [`docs/modding/MODDING.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/MODDING.md) | Modding notes and future mod support. |
-| [`docs/modding/TOWNS_PLUS_PLUS.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/TOWNS_PLUS_PLUS.md) | Towns++ related notes. |
-| [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/docs/CHANGELOG.md) | Project change history. |
-| [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/docs/systems/PricesManager.md) | PricesManager system documentation. |
+[Repository Docs Index](Repository-Docs-Index)
 
 ---
 
