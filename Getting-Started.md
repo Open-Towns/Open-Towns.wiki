@@ -4,35 +4,38 @@ Welcome to Open-Towns development.
 
 This page is the starting point for new contributors who want to build, run, document, test, or contribute to Open-Towns.
 
-The goal of this page is to help contributors understand where to begin and which documentation to read next.
+The goal is to keep this page simple, useful, and accurate while the project documentation grows.
 
 ---
 
-## Contributor Path
+## Start Here
 
-New contributors should follow this path:
+New contributors should begin with these steps:
 
-1. [Development Environment Setup](Development-Environment-Setup)
-2. [Build Open-Towns](#build-open-towns)
-3. [How to Contribute](How-to-Contribute)
-4. [Issue Workflow](Issue-Workflow)
-5. [Pull Request Workflow](Pull-Request-Workflow)
+```text
+1. Read the project README
+2. Clone the repository
+3. Build the project locally
+4. Run the project locally
+5. Find or create an issue
+6. Create a focused branch
+7. Open a pull request
+```
 
 ---
 
-## What You Need First
+## Project README
 
-Before working on Open-Towns, contributors should have:
+The main project overview lives in the repository root:
 
-- Git installed
-- Java / JDK installed
-- A working IDE or code editor
-- Basic familiarity with GitHub issues and pull requests
-- A local copy of the repository
+- [`README.md`](https://github.com/Open-Towns/Open-Towns/blob/main/README.md)
 
-Development environment details should live here:
+The README should stay focused on:
 
-- [Development Environment Setup](Development-Environment-Setup)
+- what Open-Towns is
+- how to get started quickly
+- where documentation lives
+- how to find community and contribution links
 
 ---
 
@@ -47,7 +50,7 @@ cd Open-Towns
 
 ## Build Open-Towns
 
-The full build instructions are maintained in the repository:
+The build instructions are maintained in the repository:
 
 - [`docs/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/BUILDING.md)
 
@@ -57,45 +60,67 @@ Use that file as the source of truth for:
 - build commands
 - run commands
 - platform-specific notes
-- troubleshooting build issues
+- build troubleshooting
+
+Before making changes, contributors should confirm that the project builds and runs locally.
 
 ---
 
-## First-Time Contributor Checklist
+## Basic Contributor Workflow
 
-Before making a code change:
+Open-Towns should use an issue-first workflow when possible.
 
-- [ ] Read this Getting Started page.
-- [ ] Set up your development environment.
-- [ ] Clone the repository.
-- [ ] Build the project locally.
-- [ ] Run the project locally.
-- [ ] Read the contribution workflow.
-- [ ] Find or create a related issue.
-- [ ] Create a focused branch.
-- [ ] Make the change.
-- [ ] Test the change.
-- [ ] Open a pull request.
+A normal contribution should look like this:
 
----
-
-## Contribution Workflow
-
-Open-Towns uses an issue-first workflow.
-
-In most cases, every change should have a related GitHub issue before a pull request is opened.
-
-Read:
-
-- [How to Contribute](How-to-Contribute)
-- [Issue Workflow](Issue-Workflow)
-- [Pull Request Workflow](Pull-Request-Workflow)
+```text
+Issue
+  ↓
+Branch
+  ↓
+Change
+  ↓
+Test
+  ↓
+Pull Request
+  ↓
+Review
+  ↓
+Merge
+```
 
 ---
 
-## Recommended Branch Names
+## Issues
+
+Before starting work, check whether an issue already exists.
+
+Use issues for:
+
+- bugs
+- feature requests
+- documentation work
+- refactors
+- testing tasks
+- modding support
+- UI or scaling problems
+
+If no issue exists, create one before opening a pull request when possible.
+
+A good issue should explain:
+
+- what the problem or request is
+- why it matters
+- where it happens
+- any screenshots, logs, or examples
+- what a good fix might look like, if known
+
+---
+
+## Branch Names
 
 Use clear branch names that describe the purpose of the change.
+
+Examples:
 
 ```text
 fix/menu-scaling
@@ -103,9 +128,10 @@ feature/mod-load-order
 docs/prices-manager
 refactor/caravan-pricing
 test/prices-manager
+build/github-actions
 ```
 
-Good branch names usually start with:
+Good prefixes include:
 
 ```text
 fix/
@@ -119,29 +145,95 @@ ci/
 
 ---
 
-## Good First Issues
+## Pull Requests
 
-Good first issues should be small, focused, and safe for new contributors.
+Pull requests should be focused and easy to review.
 
-Examples:
+A good pull request explains:
 
-- Fix a typo in documentation
-- Add missing build notes
-- Improve comments in a small system
-- Add a test for existing behavior
-- Document a known system
-- Fix a small UI scaling issue
-- Clean up a small isolated bug
+- what changed
+- why it changed
+- where the changed code lives
+- how the change works
+- how it was tested
+- whether documentation was updated
+- whether saves, mods, data files, or configuration are affected
 
-Avoid starting with large refactors, save/load changes, mod loading changes, or broad architecture changes unless discussed first.
+Avoid mixing unrelated work in the same pull request.
+
+For example, do not combine:
+
+```text
+feature work
++ formatting cleanup
++ unrelated refactor
++ documentation rewrite
+```
+
+unless the changes are intentionally connected.
 
 ---
 
-## Documentation Expectations
+## Testing
 
-Open-Towns values clear documentation.
+Before opening a pull request, test what you changed.
 
-When adding or changing a system, try to document:
+Useful checks include:
+
+```bash
+./gradlew test
+```
+
+On Windows PowerShell:
+
+```powershell
+.\gradlew test
+```
+
+Also test manually when appropriate:
+
+- launch the game
+- verify the changed menu or screen
+- test the affected gameplay behavior
+- check related data files
+- confirm no obvious errors appear in logs
+
+If a change was not tested, say that clearly in the pull request.
+
+---
+
+## Documentation
+
+Documentation can live in two places:
+
+```text
+README.md = short project overview
+docs/ = technical source-of-truth documentation
+Wiki = navigation, summaries, and contributor guidance
+```
+
+Technical documentation should usually live in the repository `docs/` folder so it is versioned with the code.
+
+The Wiki should help contributors find and understand that documentation.
+
+---
+
+## Current Repository Docs
+
+| Document | Purpose |
+|---|---|
+| [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md) | Main project overview. |
+| [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/docs/getting-started/BUILDING.md) | Build and run instructions. |
+| [`docs/modding/MODDING.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/MODDING.md) | Modding notes and future mod support. |
+| [`docs/modding/TOWNS_PLUS_PLUS.md`](https://github.com/Open-Towns/Open-Towns/docs/modding/TOWNS_PLUS_PLUS.md) | Towns++ related notes. |
+| [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/docs/CHANGELOG.md) | Project change history. |
+| [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/docs/systems/PricesManager.md) | PricesManager system documentation. |
+
+---
+
+## Documentation Standard
+
+When documenting a system, try to follow this structure:
 
 ```text
 Purpose
@@ -154,63 +246,27 @@ Important behavior
 Summary
 ```
 
-The existing `PricesManager` documentation is a good example of the preferred documentation style.
-
-Related documentation:
-
-- [`docs/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/PricesManager.md)
-- [Repository Docs Index](Repository-Docs-Index)
+The `PricesManager` documentation is a good example of the preferred style.
 
 ---
 
-## Pull Request Expectations
+## Good First Contributions
 
-Pull requests should clearly explain:
+Good first contributions should be small and focused.
 
-- what changed
-- why it changed
-- where the changed code lives
-- how the change works
-- how it was tested
-- whether documentation was updated
-- whether saves, mods, data files, or configuration are affected
+Examples:
 
-Pull requests should stay focused on one purpose.
+- fix documentation typos
+- improve build notes
+- add missing examples
+- document a small system
+- add a test for known behavior
+- fix a small UI issue
+- clean up a clearly isolated bug
 
-Do not mix unrelated cleanup, formatting, refactors, and feature work into the same pull request unless discussed first.
+Avoid starting with large refactors, save/load changes, broad architecture changes, or mod loading changes unless the work has already been discussed.
 
-Read:
-
-- [Pull Request Workflow](Pull-Request-Workflow)
-
----
-
-## Where Documentation Lives
-
-Open-Towns documentation is split between the repository and the Wiki.
-
-```text
-README = short project overview
-docs/ = technical source-of-truth documentation
-Wiki = navigation, summaries, and contributor-friendly explanations
-```
-
-The repository `docs/` folder should be used for technical documentation that belongs close to the code.
-
-The Wiki should help contributors find and understand that documentation.
-
----
-
-## Important Repository Docs
-
-| Document | Purpose |
-|---|---|
-| [`docs/README.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/README.md) | Main documentation index. |
-| [`docs/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/BUILDING.md) | Build and run instructions. |
-| [`docs/MODDING.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/MODDING.md) | Modding notes and future mod support. |
-| [`docs/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/PricesManager.md) | PricesManager system documentation. |
-| [`docs/TOWNS_PLUS_PLUS.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/TOWNS_PLUS_PLUS.md) | Towns++ related notes. |
-| [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/CHANGELOG.md) | Project change history. |
+Fell free to open new discussion's were all her to learn and contribute, your input is valued!!
 
 ---
 
@@ -218,21 +274,12 @@ The Wiki should help contributors find and understand that documentation.
 
 When asking for help, include:
 
-- what you are trying to do
-- what command you ran
-- what happened
-- what you expected to happen
-- your operating system
-- any relevant logs, screenshots, or error messages
-
-Good help request format:
-
 ```text
-I am trying to:
+What I am trying to do:
 
-I ran:
+What command I ran:
 
-I expected:
+What I expected:
 
 What happened instead:
 
@@ -241,22 +288,14 @@ Operating system:
 Relevant logs or screenshots:
 ```
 
+This makes it easier for maintainers and contributors to help quickly.
+
 ---
 
 ## Summary
 
-Start here:
+Start with the root `README.md`.
 
-1. [Development Environment Setup](Development-Environment-Setup)
-2. [`docs/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/BUILDING.md)
-3. [How to Contribute](How-to-Contribute)
-4. [Issue Workflow](Issue-Workflow)
-5. [Pull Request Workflow](Pull-Request-Workflow)
+Then build and run the project using `docs/BUILDING.md`.
 
-Build the project locally before making changes.
-
-Use issues to track work.
-
-Use pull requests to explain and review changes.
-
-Use documentation to help the next contributor understand the project.
+After that, pick a focused issue, make a clear branch, test your change, and open a pull request with enough detail for reviewers to understand the impact.
