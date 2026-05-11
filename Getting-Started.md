@@ -28,7 +28,7 @@ New contributors should begin with these steps:
 
 The main project overview lives in the repository root:
 
-- [`README.md`](https://github.com/Open-Towns/Open-Towns/blob/main/README.md)
+- [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md)
 
 The README should stay focused on:
 
@@ -52,7 +52,7 @@ cd Open-Towns
 
 The build instructions are maintained in the repository:
 
-- [`docs/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/blob/main/docs/BUILDING.md)
+- [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/docs/getting-started/BUILDING.md)
 
 Use that file as the source of truth for:
 
