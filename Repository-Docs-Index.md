@@ -15,6 +15,7 @@ Wiki pages should link to repo docs, summarize them when useful, and help contri
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/README.md) | Main project overview. |
 | [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/docs/getting-started/BUILDING.md) | Build and run instructions. |
+| Example | see md is ezpz |
 
 ## Modding
 | Document | Purpose |
