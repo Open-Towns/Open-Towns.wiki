@@ -16,22 +16,6 @@ New contributors should begin with:
 
 ---
 
-## Code Documentation
-
-The code documentation section explains how major systems in Open-Towns work.
-
-- [Code Documentation](Code-Documentation)
-
----
-
-## Modding Documentation
-
-These pages are for contributors and future modders.
-
-- [Modding Documentation](Modding-Documentation)
-
----
-
 ## Repository Documentation
 
 Some documentation lives directly in the repository under the `/docs` folder.
@@ -39,14 +23,6 @@ Some documentation lives directly in the repository under the `/docs` folder.
 The wiki should link to those documents rather than duplicating them whenever possible.
 
 - [Repository Docs Index](Repository-Docs-Index)
-
----
-
-## Maintainer Documentation
-
-Maintainer-focused documentation includes release procedures, automation, branch rules, and community workflows.
-
-- [Maintainer Documentation](Maintainer-Documentation)
 
 ---
 
