@@ -35,11 +35,20 @@ Wiki pages should link to repo docs, summarize them when useful, and help contri
 
 When adding a new documentation file:
 
-1. Add the file under `docs/subcategory`.
-2. Use a clear lowercase filename with hyphens.
-3. Link the file from this page.
-4. Keep implementation details in the repo doc.
-5. Use the Wiki for navigation, summaries, and contributor-friendly explanations.
+1. Choose the correct documentation category:
+   - `docs/getting-started/` for setup, build, run, and first-time contributor docs.
+   - `docs/modding/` for modding, Towns++, data override, and mod compatibility docs.
+   - `docs/systems/` for code systems, managers, architecture, gameplay logic, and implementation details.
+2. Add the file under the matching category folder.
+3. Use a clear lowercase filename with hyphens when possible.
+   - Example: `prices-manager.md`
+   - Example: `development-environment.md`
+   - Example: `mod-load-order.md`
+4. Link the file from this Repository Docs Index under the matching category.
+5. Keep implementation details in the repo doc.
+6. Use the Wiki for navigation, summaries, and contributor-friendly explanations.
+
+If a document does not clearly fit one of the current categories, discuss whether a new category is needed before adding it.
 
 ---
 
