@@ -19,5 +19,6 @@
   - [Caravan Item Data](Systems-CaravanItemData)
   - [Caravan Manager](Systems-CaravanManager)
   - [Caravan Manager Item](Systems-CaravanManagerItem)
+  - [Documentation System](Systems-DocumentationSystem)
   - [Prices Manager](Systems-PricesManager)
   - [Tooltip Renderer](Systems-TooltipRenderer)
