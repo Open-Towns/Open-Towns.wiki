@@ -17,8 +17,6 @@ Repository docs are used for technical documentation that should stay close to t
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/wiki/Repository-README) | Main project overview, install notes, and Gradle quick start. |
 | [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CHANGELOG) | Historic Towns patch notes and release changes. |
-| [`docs/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-PricesManager) | `PricesManager` is responsible for calculating the base value of items, including extra value from military item stats. |
-| [`docs/TooltipRenderer.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-TooltipRenderer) | `TooltipRenderer` is now the preferred place for tooltip rendering logic. |
 
 ## Getting Started
 | Document | Purpose |
@@ -39,6 +37,7 @@ Repository docs are used for technical documentation that should stay close to t
 | [`docs/systems/CaravanManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-CaravanManager) | `CaravanManager` is responsible for loading caravan definitions from XML and storing them in memory for the game to use. |
 | [`docs/systems/CaravanManagerItem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-CaravanManagerItem) | `CaravanManagerItem` represents a caravan template loaded from XML. |
 | [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-PricesManager) | `PricesManager` is responsible for calculating the base value of items, including extra value from military item stats. |
+| [`docs/systems/TooltipRenderer.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-TooltipRenderer) | `TooltipRenderer` is now the preferred place for tooltip rendering logic. |
 
 ---
 

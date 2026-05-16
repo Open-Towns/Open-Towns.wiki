@@ -1,4 +1,4 @@
-<!-- Generated from docs/TooltipRenderer.md by .github/workflows/Document-index.yml. Do not edit this wiki page by hand. -->
+<!-- Generated from docs/systems/TooltipRenderer.md by .github/workflows/Document-index.yml. Do not edit this wiki page by hand. -->
 
 
 ## TooltipRenderer
