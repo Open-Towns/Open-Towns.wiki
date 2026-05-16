@@ -6,6 +6,9 @@
 
 - **Repository Docs**
   - [CHANGELOG](Docs-CHANGELOG)
+  - [Caravan Item Data](Docs-CaravanItemData)
+  - [Caravan Manager](Docs-CaravanManager)
+  - [Caravan Manager Item](Docs-CaravanManagerItem)
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)

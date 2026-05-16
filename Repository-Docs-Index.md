@@ -17,6 +17,10 @@ Repository docs are used for technical documentation that should stay close to t
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/wiki/Repository-README) | Main project overview, install notes, and Gradle quick start. |
 | [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CHANGELOG) | Historic Towns patch notes and release changes. |
+| [`docs/CaravanItemData.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanItemData) | Create: |
+| [`docs/CaravanManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanManager) | `CaravanManager` is responsible for loading caravan definitions from XML and storing them in memory for the game to use. |
+| [`docs/CaravanManagerItem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanManagerItem) | `CaravanManagerItem` represents a caravan template loaded from XML. |
+| [`docs/REPOSITORY_DOCS_INDEX.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-REPOSITORY_DOCS_INDEX) | This page tracks documentation files that live in the Open-Towns repository. |
 
 ## Getting Started
 | Document | Purpose |
