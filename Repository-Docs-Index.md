@@ -17,9 +17,6 @@ Repository docs are used for technical documentation that should stay close to t
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/wiki/Repository-README) | Main project overview, install notes, and Gradle quick start. |
 | [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CHANGELOG) | Historic Towns patch notes and release changes. |
-| [`docs/CaravanItemData.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanItemData) | Create: |
-| [`docs/CaravanManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanManager) | `CaravanManager` is responsible for loading caravan definitions from XML and storing them in memory for the game to use. |
-| [`docs/CaravanManagerItem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CaravanManagerItem) | `CaravanManagerItem` represents a caravan template loaded from XML. |
 | [`docs/REPOSITORY_DOCS_INDEX.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-REPOSITORY_DOCS_INDEX) | This page tracks documentation files that live in the Open-Towns repository. |
 
 ## Getting Started
@@ -42,6 +39,7 @@ Repository docs are used for technical documentation that should stay close to t
 | [`docs/systems/CaravanManagerItem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-CaravanManagerItem) | `CaravanManagerItem` represents a caravan template loaded from XML. |
 | [`docs/systems/DocumentationSystem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-DocumentationSystem) | The documentation system keeps technical docs in the repository and publishes contributor-facing navigation to the GitHub Wiki. |
 | [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-PricesManager) | `PricesManager` is responsible for calculating the base value of items, including extra value from military item stats. |
+| [`docs/systems/Tasks.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-Tasks) | The `xaos.tasks` package handles player-created tasks, citizen work orders, task placement, task cancellation, and immediate God Mode execution. |
 | [`docs/systems/TooltipRenderer.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-TooltipRenderer) | `TooltipRenderer` is now the preferred place for tooltip rendering logic. |
 
 ---

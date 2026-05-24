@@ -6,9 +6,6 @@
 
 - **Repository Docs**
   - [CHANGELOG](Docs-CHANGELOG)
-  - [Caravan Item Data](Docs-CaravanItemData)
-  - [Caravan Manager](Docs-CaravanManager)
-  - [Caravan Manager Item](Docs-CaravanManagerItem)
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
@@ -24,4 +21,5 @@
   - [Caravan Manager Item](Systems-CaravanManagerItem)
   - [Documentation System](Systems-DocumentationSystem)
   - [Prices Manager](Systems-PricesManager)
+  - [Tasks](Systems-Tasks)
   - [Tooltip Renderer](Systems-TooltipRenderer)
