@@ -17,14 +17,15 @@ Repository docs are used for technical documentation that should stay close to t
 |---|---|
 | [`README.md`](https://github.com/Open-Towns/Open-Towns/wiki/Repository-README) | Main project overview, install notes, and Gradle quick start. |
 | [`docs/CHANGELOG.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CHANGELOG) | Historic Towns patch notes and release changes. |
+| [`docs/CONTRIBUTING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-CONTRIBUTING) | Thank you for contributing to Open Towns. |
 | [`docs/REPOSITORY_DOCS_INDEX.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-REPOSITORY_DOCS_INDEX) | This page tracks documentation files that live in the Open-Towns repository. |
+| [`docs/pull_request_template.md`](https://github.com/Open-Towns/Open-Towns/wiki/Docs-pull_request_template) | Reusable pull request template for contributors. |
 
 ## Getting Started
 | Document | Purpose |
 |---|---|
 | [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-BUILDING) | This repository keeps the original released Towns layout: Java source, XML data, and INI files all live under `src/`. |
 | [`docs/getting-started/CONTRIBUTING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-CONTRIBUTING) | Thank you for contributing to Open Towns. |
-| [`docs/getting-started/PRTemplate.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-PRTemplate) | Reusable pull request template for contributors. |
 
 ## Modding
 | Document | Purpose |

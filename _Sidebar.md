@@ -6,11 +6,12 @@
 
 - **Repository Docs**
   - [CHANGELOG](Docs-CHANGELOG)
+  - [CONTRIBUTING](Docs-CONTRIBUTING)
+  - [pull request template](Docs-pull_request_template)
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
   - [CONTRIBUTING](Getting-Started-CONTRIBUTING)
-  - [PRTemplate](Getting-Started-PRTemplate)
 
 - **Modding**
   - [MODDING](Modding-MODDING)

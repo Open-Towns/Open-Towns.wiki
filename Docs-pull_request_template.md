@@ -1,4 +1,4 @@
-<!-- Generated from docs/getting-started/PRTemplate.md by .github/workflows/Document-index.yml. Do not edit this wiki page by hand. -->
+<!-- Generated from docs/pull_request_template.md by .github/workflows/Document-index.yml. Do not edit this wiki page by hand. -->
 
 # Pull Request Summary
 
