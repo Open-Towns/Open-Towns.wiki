@@ -11,7 +11,6 @@
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
-  - [CONTRIBUTING](Getting-Started-CONTRIBUTING)
 
 - **Modding**
   - [MODDING](Modding-MODDING)
