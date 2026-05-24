@@ -24,7 +24,8 @@ Repository docs are used for technical documentation that should stay close to t
 ## Getting Started
 | Document | Purpose |
 |---|---|
-| [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-BUILDING) | This repository keeps the original released Towns layout: Java source, XML data, and INI files all live under `src/`. |
+| [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-BUILDING) | This repository keeps the original Towns project layout: Java source, XML data, INI files, and runtime-relative resources all live under `src/`. |
+| [`docs/getting-started/GRADLE_TASKS.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-GRADLE_TASKS) | This document lists the Open-Towns Gradle tasks that matter for setup, development, verification, local overlays, and release packaging. |
 
 ## Modding
 | Document | Purpose |

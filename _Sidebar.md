@@ -11,6 +11,7 @@
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
+  - [GRADLE TASKS](Getting-Started-GRADLE_TASKS)
 
 - **Modding**
   - [MODDING](Modding-MODDING)
