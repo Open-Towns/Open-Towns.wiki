@@ -23,6 +23,7 @@ Repository docs are used for technical documentation that should stay close to t
 | Document | Purpose |
 |---|---|
 | [`docs/getting-started/BUILDING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-BUILDING) | This repository keeps the original released Towns layout: Java source, XML data, and INI files all live under `src/`. |
+| [`docs/getting-started/CONTRIBUTING.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-CONTRIBUTING) | Thank you for contributing to Open Towns. |
 | [`docs/getting-started/PRTemplate.md`](https://github.com/Open-Towns/Open-Towns/wiki/Getting-Started-PRTemplate) | Reusable pull request template for contributors. |
 
 ## Modding

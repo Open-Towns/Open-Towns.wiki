@@ -9,6 +9,7 @@
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
+  - [CONTRIBUTING](Getting-Started-CONTRIBUTING)
   - [PRTemplate](Getting-Started-PRTemplate)
 
 - **Modding**
