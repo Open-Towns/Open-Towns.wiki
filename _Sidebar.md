@@ -11,6 +11,7 @@
 
 - **Getting Started**
   - [BUILDING](Getting-Started-BUILDING)
+  - [CHANGELOG AUTOMATION](Getting-Started-CHANGELOG_AUTOMATION)
   - [GRADLE TASKS](Getting-Started-GRADLE_TASKS)
 
 - **Modding**
