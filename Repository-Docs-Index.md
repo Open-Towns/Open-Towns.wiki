@@ -44,6 +44,7 @@ Repository docs are used for technical documentation that should stay close to t
 | [`docs/systems/PricesManager.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-PricesManager) | `PricesManager` is responsible for calculating the base value of items, including extra value from military item stats. |
 | [`docs/systems/Tasks.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-Tasks) | The `xaos.tasks` package handles player-created tasks, citizen work orders, task placement, task cancellation, and immediate God Mode execution. |
 | [`docs/systems/TooltipRenderer.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-TooltipRenderer) | `TooltipRenderer` is now the preferred place for tooltip rendering logic. |
+| [`docs/systems/UIPanelScaler.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-UIPanelScaler) | `UIPanelScaler` is a shared helper class for scaling UI panel positions, sizes, tiles, icons, and mouse hitboxes. |
 
 ---
 

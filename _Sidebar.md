@@ -26,3 +26,4 @@
   - [Prices Manager](Systems-PricesManager)
   - [Tasks](Systems-Tasks)
   - [Tooltip Renderer](Systems-TooltipRenderer)
+  - [UIPanel Scaler](Systems-UIPanelScaler)
