@@ -22,6 +22,7 @@
   - [Caravan Item Data](Systems-CaravanItemData)
   - [Caravan Manager](Systems-CaravanManager)
   - [Caravan Manager Item](Systems-CaravanManagerItem)
+  - [Command Dispatcher System](Systems-CommandDispatcherSystem)
   - [Documentation System](Systems-DocumentationSystem)
   - [Prices Manager](Systems-PricesManager)
   - [Tasks](Systems-Tasks)
