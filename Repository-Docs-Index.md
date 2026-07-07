@@ -46,7 +46,7 @@ Repository docs are used for technical documentation that should stay close to t
 | [`docs/systems/Tasks.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-Tasks) | The `xaos.tasks` package handles player-created tasks, citizen work orders, task placement, task cancellation, and immediate God Mode execution. |
 | [`docs/systems/TooltipRenderer.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-TooltipRenderer) | `TooltipRenderer` is now the preferred place for tooltip rendering logic. |
 | [`docs/systems/UIPanelScaler.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-UIPanelScaler) | `UIPanelScaler` is a shared helper class for scaling UI panel positions, sizes, tiles, icons, and mouse hitboxes. |
-| [`docs/systems/XMLMenuSystem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-XMLMenuSystem) | The new menu system moves menu layout out of hardcoded Java and into XML files. |
+| [`docs/systems/XMLMenuSystem.md`](https://github.com/Open-Towns/Open-Towns/wiki/Systems-XMLMenuSystem) | The menu system moves menu layout out of hardcoded Java and into XML files while still using the existing `SmartMenu` runtime model. |
 
 ---
 
